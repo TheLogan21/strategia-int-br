@@ -1,4 +1,5 @@
 # Stratégica - Interiores & Branding
+**Web in Live:** https://strategia-int-br.vercel.app/
 
 Plataforma informativa web para **Stratégica**, una agencia dedicada al diseño de interiores, branding y comunicación visual. Construida con un enfoque _mobile-first_ y estética moderna.
 
