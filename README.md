@@ -1,59 +1,57 @@
-# StrategiaIntBr
+# Stratégica - Interiores & Branding
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.0.
+Plataforma informativa web para **Stratégica**, una agencia dedicada al diseño de interiores, branding y comunicación visual. Construida con un enfoque _mobile-first_ y estética moderna.
 
-## Development server
+## 🚀 Características
 
-To start a local development server, run:
+- **Diseño Mobile First:** Optimizado para una experiencia fluida en dispositivos móviles y escritorio.
+- **Hero dinámico:** Slider de fondo con efectos de transición suave utilizando Swiper.js.
+- **Formulario Funcional:** Sistema de contacto integrado con Web3Forms que envía correos reales sin necesidad de backend propio.
+- **Arquitectura Standalone:** Uso de componentes independientes de Angular para un código más modular y ligero.
+- **Angular Signals:** Gestión de estado moderna para el formulario de contacto.
 
-```bash
-ng serve
-```
+## 🛠️ Tech Stack
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- **Framework:** [Angular 19+](https://angular.dev/) (Standalone Components)
+- **Estilos:** [Tailwind CSS v4](https://tailwindcss.com/) & [DaisyUI v5](https://daisyui.com/)
+- **Slider:** [Swiper.js](https://swiperjs.com/)
+- **Backend de Contacto:** [Web3Forms API](https://web3forms.com/)
 
-## Code scaffolding
+## 📦 Estructura de Componentes
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- `Navbar`: Navegación pegajosa con efecto glassmorphism.
+- `Hero`: Sección de impacto con slider de proyectos.
+- `About`: Información sobre la esencia de la marca.
+- `Services`: Catálogo de soluciones (Stands, Señalética, Interiorismo, etc.).
+- `ConceptsGallery`: Galería visual de conceptos y visión de diseño.
+- `ContactForm`: Formulario validado y funcional.
+- `Footer`: Redes sociales y marcas asociadas.
 
-```bash
-ng generate component component-name
-```
+## 💻 Desarrollo
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### Servidor de desarrollo
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Para iniciar el proyecto localmente, ejecuta:
 
 ```bash
-ng test
+ng serve -o
 ```
 
-## Running end-to-end tests
+Navega a `http://localhost:4200/`.
 
-For end-to-end (e2e) testing, run:
+### Producción
+
+Para generar el bundle de producción:
 
 ```bash
-ng e2e
+npm run build
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## 🔑 Configuración
 
-## Additional Resources
+El formulario de contacto requiere una **Access Key** de Web3Forms. Se configura en el archivo:
+`src/app/components/contact-form/contact-form.ts`
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+```typescript
+private readonly WEB3FORMS_KEY = 'tu-clave-aqui';
+```
